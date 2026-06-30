@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ok7b6tqoao6o"]
+
+[ext_resource type="Script" uid="uid://1rs7dsdk17ih" path="res://note.gd" id="1_pmjlu"]
+[ext_resource type="Texture2D" uid="uid://bvxyinn07f76c" path="res://bolavermelha.png" id="2_6st8q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ewwnu"]
+radius = 64.28063
+
+[node name="Note" type="Area2D" unique_id=249118747]
+script = ExtResource("1_pmjlu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=408979020]
+position = Vector2(131.99998, 15)
+scale = Vector2(0.48816568, 0.49238577)
+texture = ExtResource("2_6st8q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1688483819]
+position = Vector2(136, 9)
+shape = SubResource("CircleShape2D_ewwnu")
